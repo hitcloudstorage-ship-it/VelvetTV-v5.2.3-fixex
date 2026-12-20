@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_label">VelvetTV STB Home Override</string>
+    <string name="accessibility_service_description">Keeps the remote Home button locked to VelvetTV Launcher on Jio STB and all Android TV / Fire TV / ISP set-top boxes. Never intercepts voice, mic, search, volume, TV/EPG, or media keys.</string>
+</resources>
